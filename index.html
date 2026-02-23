@@ -229,20 +229,14 @@
                         <input type="tel" id="telefoon" name="telefoon" placeholder="06 - 12345678">
                     </div>
                     <div class="form__group">
-                        <label for="dienst">Gewenste dienst</label>
-                        <select id="dienst" name="dienst">
-                            <option value="">Selecteer een dienst</option>
-                            <option value="interieurbouw">Interieurbouw</option>
-                            <option value="onderhoud">Onderhoud</option>
-                            <option value="reparaties">Reparaties</option>
-                            <option value="anders">Anders</option>
-                        </select>
+                        <label for="bijlage">Bijlage <span class="form__hint">(JPG, PDF, DOC, DOCX, PPT, PPTX)</span></label>
+                        <input type="file" id="bijlage" name="bijlage" accept=".jpg,.jpeg,.pdf,.doc,.docx,.ppt,.pptx">
                     </div>
                     <div class="form__group">
                         <label for="bericht">Uw bericht *</label>
                         <textarea id="bericht" name="bericht" rows="5" required placeholder="Beschrijf uw project of vraag..."></textarea>
                     </div>
-                    <button type="submit" class="btn btn--primary btn--full">Verstuur bericht</button>
+                    <button type="submit" class="btn btn--primary btn--full">Verzenden</button>
                     <div class="form__feedback" id="form-feedback"></div>
                 </form>
             </div>
@@ -259,6 +253,21 @@
             <p class="footer__copy">&copy; 2026 WoodWorkz. Alle rechten voorbehouden.</p>
         </div>
     </footer>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="modal-overlay" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div class="modal__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="9 12 11 14 15 10"/>
+                </svg>
+            </div>
+            <h3 class="modal__title" id="modal-title">Formulier verstuurd!</h3>
+            <p class="modal__body">Uw bericht is succesvol verstuurd naar WoodWorkz. Wij nemen zo snel mogelijk contact met u op.</p>
+            <button class="btn btn--primary" id="modal-close">Sluiten</button>
+        </div>
+    </div>
 
     <script src="js/main.js"></script>
 </body>
